@@ -3,7 +3,7 @@
     title: 'Driving Content Delivery Efficiency Through Classifying Cache Misses',
     date: '2025-07-19',
     categories: ["Backend"],
-    coverImage: '/images/Driving_Content_Delivery_Efficiency_Through_Classifying_Cache_Misses/9e01fbd93eb04d66.png',
+    coverImage: '/images/Driving_Content_Delivery_Efficiency_Through_Classifying_Cache_Misses/892c203d94c267c3.png',
     coverWidth: 16,
     coverHeight: 9,
     excerpt: '넷플릭스의 CDN 관리',
@@ -27,7 +27,7 @@
 
 <h2>캐시 미스</h2>
 
-<img src="/images/Driving_Content_Delivery_Efficiency_Through_Classifying_Cache_Misses/9e01fbd93eb04d66.png" alt="" class="responsive-image" />
+<img src="/images/Driving_Content_Delivery_Efficiency_Through_Classifying_Cache_Misses/892c203d94c267c3.png" alt="" class="responsive-image" />
 
 <ul>
 <li>OCA 상태와 상관 없이, 각 클라이언트 기준으로 최적의 OCA에서 데이터가 제공되지 않을 때
@@ -36,7 +36,7 @@
   <li>IP의 근접성 기준으로 결정 (BGP 경로..?)
     <details>
       <summary>그게 뭔데</summary>
-      <img src="/images/Driving_Content_Delivery_Efficiency_Through_Classifying_Cache_Misses/0092ae71dd8d46f8.png" alt="" class="responsive-image" />
+      <img src="/images/Driving_Content_Delivery_Efficiency_Through_Classifying_Cache_Misses/b32b0efe768be634.png" alt="" class="responsive-image" />
 
     </details>
 
@@ -100,7 +100,7 @@
 </ul>
 <h2>활용</h2>
 
-<img src="/images/Driving_Content_Delivery_Efficiency_Through_Classifying_Cache_Misses/a14541b444d0830b.png" alt="" class="responsive-image" />
+<img src="/images/Driving_Content_Delivery_Efficiency_Through_Classifying_Cache_Misses/85fb89988f036957.png" alt="" class="responsive-image" />
 
 <p>대충 이런 대시보드 만들고 알림 받아서, 캐시 미스 너무 높아지면 장애 대응하거나 잘못 예측된 콘텐츠를 OCA에 신속하게 배포한다던지 등등을 한다고 합니다</p>
 
@@ -110,7 +110,7 @@
 
 <p><a href="https://netflixtechblog.com/behind-the-streams-live-at-netflix-part-1-d23f917c2f40">Behind the Streams: Live at Netflix. Part 1</a></p>
 
-<img src="/images/Driving_Content_Delivery_Efficiency_Through_Classifying_Cache_Misses/6f37896bd050bdf8.png" alt="" class="responsive-image" />
+<img src="/images/Driving_Content_Delivery_Efficiency_Through_Classifying_Cache_Misses/3773b8f164471c58.png" alt="" class="responsive-image" />
 
 <p>와 가뜩이나 요새 미디어한테 두드려맞고 있는데 이거 완전 좋은 글감이잖아?</p>
 
