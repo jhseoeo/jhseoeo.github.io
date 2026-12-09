@@ -3,7 +3,7 @@
     title: 'MoQ',
     date: '2026-02-03',
     categories: ["Backend","Media"],
-    coverImage: '/images/MoQ/bd7c2ff662673900.png',
+    coverImage: '/images/MoQ/a2871d9ef6429d36.png',
     coverWidth: 16,
     coverHeight: 9,
     excerpt: 'Young하고 MZ한 미디어 프로토콜',
@@ -20,7 +20,7 @@
 
 <p><a href="https://blog.cloudflare.com/moq/">MoQ: Refactoring the Internet's real-time media stack</a></p>
 
-<img src="/images/MoQ/bd7c2ff662673900.png" alt="" class="responsive-image" />
+<img src="/images/MoQ/a2871d9ef6429d36.png" alt="" class="responsive-image" />
 
 <h2>미디어 프로토콜의 진화</h2>
 
@@ -75,7 +75,7 @@
 
 <h3>아키텍처</h3>
 
-<img src="/images/MoQ/22394d8568ee2890.png" alt="" class="responsive-image" />
+<img src="/images/MoQ/5c8aa4a008d747eb.png" alt="" class="responsive-image" />
 
 <ol>
 <li>QUIC / Webtransport: 플레인 QUIC을 쓰거나, 브라우저 위에서는 <a href="https://www.ietf.org/archive/id/draft-ietf-webtrans-http3-02.html">WebTransport</a>를 사용할 수도 있음</li>
@@ -113,7 +113,7 @@
 
 <h3>시퀀스</h3>
 
-<img src="/images/MoQ/e3c311b21625f439.png" alt="" class="responsive-image" />
+<img src="/images/MoQ/4d2c9ed3607f798f.png" alt="" class="responsive-image" />
 
 <ul>
 <li>연결 수립 과정을 나타낸 시퀀스 다이어그램인데, 사실 특별할 건 없다</li>
@@ -126,7 +126,7 @@
 </ul>
 <details>
   <summary>subscriber 없이 일단 relay에 publish하는 방식도 있다는 듯 하다</summary>
-  <img src="/images/MoQ/e66eecb6f25a13c1.png" alt="" class="responsive-image" />
+  <img src="/images/MoQ/1728c6507a6b0542.png" alt="" class="responsive-image" />
 
 </details>
 
