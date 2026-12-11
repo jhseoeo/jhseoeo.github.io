@@ -3,7 +3,7 @@
     title: 'HLS',
     date: '2024-09-30',
     categories: ["Backend"],
-    coverImage: '/images/HLS/0c35ba3b4f010682.png',
+    coverImage: '/images/HLS/af94a3678317b8c3.png',
     coverWidth: 16,
     coverHeight: 9,
     excerpt: '',
@@ -85,15 +85,15 @@ high_bandwidth.m3u8</code></pre>
 
 <p>귀여운 댕댕이 영상이 hls로 날아가는 걸 개발자 도구로 까보았다</p>
 
-<img src="/images/HLS/0c35ba3b4f010682.png" alt="" class="responsive-image" />
+<img src="/images/HLS/af94a3678317b8c3.png" alt="" class="responsive-image" />
 
-<img src="/images/HLS/3623500a8a2dd93e.png" alt="" class="responsive-image" />
+<img src="/images/HLS/1f0b27b3fe5872a6.png" alt="" class="responsive-image" />
 
 <p>Content-Type: application/vnd.apple.mpegurl</p>
 
 <p>request body에 m3u8이 왔다</p>
 
-<img src="/images/HLS/f5a414039e5585d1.png" alt="" class="responsive-image" />
+<img src="/images/HLS/4bc5e222e51bb75c.png" alt="" class="responsive-image" />
 
 <p>Content-Type: application/octet-stream</p>
 
@@ -103,7 +103,7 @@ high_bandwidth.m3u8</code></pre>
 
 <p>넷플릭스도 쓰는가보다 안 쓸 리가 없지</p>
 
-<img src="/images/HLS/49c881a784b1f1f5.png" alt="" class="responsive-image" />
+<img src="/images/HLS/0af6cb324b2decb9.png" alt="" class="responsive-image" />
 
 <p>m3u8은 잘 숨겨놓은 것인지 못찾았다. 추측컨대 개발자도구에서 안보이게 어느정도 암호화? 걸 수도 있는 듯</p>
 
