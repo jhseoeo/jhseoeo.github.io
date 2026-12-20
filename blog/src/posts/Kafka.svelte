@@ -3,7 +3,7 @@
     title: 'Kafka',
     date: '2024-08-12',
     categories: ["Backend","논문"],
-    coverImage: '/images/Kafka/5ae27af75ec61e1c.png',
+    coverImage: '/images/Kafka/a7cac811600169ff.png',
     coverWidth: 16,
     coverHeight: 9,
     excerpt: '',
@@ -79,7 +79,7 @@
 
 <h2>3. Architecture and Design Principle</h2>
 
-<img src="/images/Kafka/5ae27af75ec61e1c.png" alt="" class="responsive-image" />
+<img src="/images/Kafka/a7cac811600169ff.png" alt="" class="responsive-image" />
 
 <p>topic: 특정 타입의 메세지 스트림</p>
 
