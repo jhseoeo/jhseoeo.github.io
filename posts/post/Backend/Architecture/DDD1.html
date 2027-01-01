@@ -8,14 +8,14 @@
 		
 		<link href="../../../../_app/immutable/assets/0.CWEFMGw7.css" rel="stylesheet">
 		<link href="../../../../_app/immutable/assets/CodeBlockWrapper.DOA6KAmR.css" rel="stylesheet">
-		<link rel="modulepreload" href="../../../../_app/immutable/entry/start.HOMhWyk1.js">
-		<link rel="modulepreload" href="../../../../_app/immutable/chunks/Cr_Zfxsq.js">
+		<link rel="modulepreload" href="../../../../_app/immutable/entry/start.nUV2YaYR.js">
+		<link rel="modulepreload" href="../../../../_app/immutable/chunks/uf0bQkd0.js">
 		<link rel="modulepreload" href="../../../../_app/immutable/chunks/CVx5jffJ.js">
 		<link rel="modulepreload" href="../../../../_app/immutable/chunks/DIeogL5L.js">
 		<link rel="modulepreload" href="../../../../_app/immutable/chunks/DMgF1Uhx.js">
 		<link rel="modulepreload" href="../../../../_app/immutable/chunks/D0iwhpLH.js">
 		<link rel="modulepreload" href="../../../../_app/immutable/chunks/ByF348JK.js">
-		<link rel="modulepreload" href="../../../../_app/immutable/entry/app.CRtcpDEB.js">
+		<link rel="modulepreload" href="../../../../_app/immutable/entry/app.xf4mkmdf.js">
 		<link rel="modulepreload" href="../../../../_app/immutable/chunks/Dp1pzeXC.js">
 		<link rel="modulepreload" href="../../../../_app/immutable/chunks/D_kqQSo5.js">
 		<link rel="modulepreload" href="../../../../_app/immutable/chunks/2cXyNWGb.js">
@@ -24,7 +24,7 @@
 		<link rel="modulepreload" href="../../../../_app/immutable/chunks/BmVC6lTd.js">
 		<link rel="modulepreload" href="../../../../_app/immutable/chunks/BnZK2-eX.js">
 		<link rel="modulepreload" href="../../../../_app/immutable/chunks/C0t2u1D1.js">
-		<link rel="modulepreload" href="../../../../_app/immutable/nodes/0.BdET61FZ.js">
+		<link rel="modulepreload" href="../../../../_app/immutable/nodes/0.CKGIySHQ.js">
 		<link rel="modulepreload" href="../../../../_app/immutable/chunks/D7leeM5l.js">
 		<link rel="modulepreload" href="../../../../_app/immutable/chunks/DKQVeb5P.js">
 		<link rel="modulepreload" href="../../../../_app/immutable/chunks/CP-r3QU3.js">
@@ -34,7 +34,7 @@
 		<link rel="modulepreload" href="../../../../_app/immutable/chunks/D2vXKg8d.js">
 		<link rel="modulepreload" href="../../../../_app/immutable/chunks/DJh_0fka.js">
 		<link rel="modulepreload" href="../../../../_app/immutable/chunks/Dg0EvQHI.js">
-		<link rel="modulepreload" href="../../../../_app/immutable/nodes/12.cTf2UIu_.js">
+		<link rel="modulepreload" href="../../../../_app/immutable/nodes/12.boY7gQnN.js">
 		<link rel="modulepreload" href="../../../../_app/immutable/chunks/DF2T1Nhr.js">
 		<link rel="modulepreload" href="../../../../_app/immutable/chunks/CxRPdVhl.js"><!--1y1qu0s--><meta data-key="description" name="description" content="History of Domain Driven Design"/> <meta property="og:type" content="article"/> <meta property="og:title" content="Domain Driven Design의 역사"/> <meta property="og:description" content="History of Domain Driven Design"/><!----><title>Domain Driven Design의 역사</title>
 		<!-- You can replace this block to update the Google fonts used in the project -->
@@ -73,19 +73,19 @@ Microsoft나 Amazon 같은 기업에서도 내부적으로 DDD를 사용하므�
 다음 장에서 이에 대해 자세히 살펴보자.</p> <br/><br/> <h2 id="언제-ddd를-사용해야-할까"><a aria-hidden="true" tabindex="-1" href="#언제-ddd를-사용해야-할까"><span class="icon icon-link"></span></a>언제 DDD를 사용해야 할까?</h2> <hr/> <p>DDD는 크고 복잡한 시스템에 더 적합하다.
 절대다수의 소프트웨어 개발자들이 작성하는 소프트웨어는 기본적인 CRUD 애플리케이션이다.
 이러한 애플리케이션에 DDD를 적용하는 것은 오히려 더 복잡하고 비효율적일 수 있다.</p> <p>Big Red Book에서는 다음과 같은 DDD 스코어 카드를 제시한다.</p> <table><thead><tr><th>프로젝트 종류</th><th>포인트</th><th>고려할 사항</th></tr></thead><tbody><tr><td>주로 DB에서 단순한 CRUD 작업만을 하는가?</td><td>0</td><td>‘단순하다’는 평가를 내리는 게 쉽지 않긴 하지만, 입력과 출력 사이에 많은 비즈니스 로직이 있는 경우 이 범주에 맞지 않을 수 있다. 반면, 입력을 Validating하여 데이터베이스 레이어로 전달하는 것 뿐이라면 이 범주에 속한다.</td></tr><tr><td>애플리케이션이 30개 미만의 유저 스토리 및 비즈니스 플로우를 가지는가?</td><td>1</td><td>만약 미래에도 이러한 유저 스토리가 추가되지 않고 자잘한 마이너 업데이트만 계획되어 있다면, DDD를 적용할 필요성이 높지 않은 셈이다.</td></tr><tr><td>애플리케이션이 40개 이상의 유저 스토리 및 비즈니스 플로우를 가지는가?</td><td>2</td><td>이 단계에서부터는 DDD를 도입하는 것을 적극적으로 고려해볼만 하다. 복잡한 시스템을 구축하고 있는 것 같다면, 미리 DDD를 도입하는 것이 좋을 수도 있다.</td></tr><tr><td>애플리케이션이 점차 복잡해질 가능성이 있는가?</td><td>3</td><td>어떤 애플리케이션은 간단하게 시작하지만, 복잡도가 증가하기도 한다. 예를 들어 스타트업에서는 처음 몇 달 동안은 간단한 일만 할 수 있지만, 투자를 받고 나면 해결하려는 문제의 복잡성을 강화해야 한다</td></tr><tr><td>애플리케이션이 오래동안 유지될 것이며, 변경 사항은 간단하지 않을 것으로 예상된다.</td><td>4</td><td>정기적인 변경을 거치지 않는 프로그램은 거의 없다. DDD가 적합한지 판단하기 위해, 필요한 변경 사항의 복잡도를 이해하는 것은 중요한 일이다. 간단한 변경 사항보다는 크고 복잡한 변경 사항이 이 카테고리에 보다 적합하다고 볼 수 있다.</td></tr><tr><td>현재 도메인이 새롭기 때문에 잘 이해하지 못한 상태이며, 내가 아는 한 이러한 종류의 시스템을 구축해본 사람이 없다.</td><td>5</td><td>모델링과 도메인 정의는 DDD의 빵과 버터와 같다</td></tr></tbody></table> <p>만약 테이블에서 7 포인트 이상을 획득했다면, DDD를 적용하는 것이 좋다고 볼 수 있다.
-반면 7 포인트 미만이라면, DDD의 일부 원칙이 도움이 될 수는 있지만 제대로 된 DDD를 적용하는 것은 비효율적일 수 있다.</p> <br/><br/> <h2 id="references"><a aria-hidden="true" tabindex="-1" href="#references"><span class="icon icon-link"></span></a>References</h2> <hr/> <center><p>[</p> <img src="https://learning.oreilly.com/covers/urn:orm:book:9781804613450/400w/" alt="Domain-Driven Design with Golang Cover" loading="lazy"/><!----> ](https://learning.oreilly.com/library/view/domain-driven-design-with/9781804613450/) <br/> [Matthew Boyle, Domain-Driven Design with Golang』, O'Reilly Media, Inc.](https://learning.oreilly.com/library/view/domain-driven-design-with/9781804613450/)</center><!----> <!--[--><aside class="post-footer"><h2>Posted in:</h2> <ul><!--[--><li><a href="/category/Golang/">Golang</a></li><li><a href="/category/Backend/">Backend</a></li><li><a href="/category/Architecture/">Architecture</a></li><li><a href="/category/Domain Driven Design/">Domain Driven Design</a></li><!--]--></ul></aside><!--]--></article> <!--[--><!--[!--><!--]--><!--]--><!----><!----></div><!----> <footer><p>© 2026 JHSeo</p></footer><!----></main></div><!----><!--]--> <!--[!--><!--]--><!--]-->
+반면 7 포인트 미만이라면, DDD의 일부 원칙이 도움이 될 수는 있지만 제대로 된 DDD를 적용하는 것은 비효율적일 수 있다.</p> <br/><br/> <h2 id="references"><a aria-hidden="true" tabindex="-1" href="#references"><span class="icon icon-link"></span></a>References</h2> <hr/> <center><p>[</p> <img src="https://learning.oreilly.com/covers/urn:orm:book:9781804613450/400w/" alt="Domain-Driven Design with Golang Cover" loading="lazy"/><!----> ](https://learning.oreilly.com/library/view/domain-driven-design-with/9781804613450/) <br/> [Matthew Boyle, Domain-Driven Design with Golang』, O'Reilly Media, Inc.](https://learning.oreilly.com/library/view/domain-driven-design-with/9781804613450/)</center><!----> <!--[--><aside class="post-footer"><h2>Posted in:</h2> <ul><!--[--><li><a href="/category/Golang/">Golang</a></li><li><a href="/category/Backend/">Backend</a></li><li><a href="/category/Architecture/">Architecture</a></li><li><a href="/category/Domain Driven Design/">Domain Driven Design</a></li><!--]--></ul></aside><!--]--></article> <!--[--><!--[!--><!--]--><!--]--><!----><!----></div><!----> <footer><p>© 2027 JHSeo</p></footer><!----></main></div><!----><!--]--> <!--[!--><!--]--><!--]-->
 			
 			<script>
 				{
-					__sveltekit_1j4hvjp = {
+					__sveltekit_17tvo0s = {
 						base: new URL("../../../..", location).pathname.slice(0, -1)
 					};
 
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.HOMhWyk1.js"),
-						import("../../../../_app/immutable/entry/app.CRtcpDEB.js")
+						import("../../../../_app/immutable/entry/start.nUV2YaYR.js"),
+						import("../../../../_app/immutable/entry/app.xf4mkmdf.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 12],
