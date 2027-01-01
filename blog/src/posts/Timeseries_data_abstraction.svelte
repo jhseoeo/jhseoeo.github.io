@@ -3,7 +3,7 @@
     title: 'Timeseries data abstraction',
     date: '2025-03-15',
     categories: ["Backend"],
-    coverImage: '/images/Timeseries_data_abstraction/54a3ab1bd9c59ba3.png',
+    coverImage: '/images/Timeseries_data_abstraction/0d8269969fbcb692.png',
     coverWidth: 16,
     coverHeight: 9,
     excerpt: '',
@@ -53,7 +53,7 @@
 
 <h2>Data Model</h2>
 
-<img src="/images/Timeseries_data_abstraction/54a3ab1bd9c59ba3.png" alt="" class="responsive-image" />
+<img src="/images/Timeseries_data_abstraction/0d8269969fbcb692.png" alt="" class="responsive-image" />
 
 <p>적당한 캡슐화와 효율적인 쿼리가 가능한 모델</p>
 
@@ -236,11 +236,11 @@
     </ul>
     <details>
       <summary>카산드라의 wide partition 문제 해결</summary>
-      <img src="/images/Timeseries_data_abstraction/cc0c466728a869db.png" alt="" class="responsive-image" />
+      <img src="/images/Timeseries_data_abstraction/e5c2065f92e7d431.png" alt="" class="responsive-image" />
 
       <details>
         <summary>기강잡기</summary>
-        <img src="/images/Timeseries_data_abstraction/958269083ec7d005.png" alt="" class="responsive-image" />
+        <img src="/images/Timeseries_data_abstraction/bb63ea44de06a462.png" alt="" class="responsive-image" />
 
       </details>
 
@@ -248,7 +248,7 @@
 
   </li>
   </ul>
-  <img src="/images/Timeseries_data_abstraction/caed89ee4ce3ba5d.png" alt="" class="responsive-image" />
+  <img src="/images/Timeseries_data_abstraction/3df097ee0eb4ac91.png" alt="" class="responsive-image" />
 
   <ul>
   <li>Time Slice
@@ -273,7 +273,7 @@
   </ul>
 </li>
 <li>Data Table
-  <img src="/images/Timeseries_data_abstraction/9cbae4d5aa5a373e.png" alt="" class="responsive-image" />
+  <img src="/images/Timeseries_data_abstraction/cf48e936bfaa55ad.png" alt="" class="responsive-image" />
 
   <ul>
   <li>time series id, time bucket, event bucket을 파티션 키로 설정하여 hot partition 예방</li>
@@ -283,7 +283,7 @@
   </ul>
 </li>
 <li>Metadata Table
-  <img src="/images/Timeseries_data_abstraction/6004520d4dd9e1b5.png" alt="" class="responsive-image" />
+  <img src="/images/Timeseries_data_abstraction/309b5f49a8dd74e1.png" alt="" class="responsive-image" />
 
   <ul>
   <li>namespace마다 존재하는, 각 time slice에 대한 설정 저장</li>
@@ -331,7 +331,7 @@
 <ul>
 <li>워크로드 관리용. 갑자기 너무 요청이 와바박 들어오면 파티션 키별로 인메모리 큐에 넣고 일정 시간에 걸쳐 분산해주자</li>
 </ul>
-<img src="/images/Timeseries_data_abstraction/6a9249c734249e13.png" alt="" class="responsive-image" />
+<img src="/images/Timeseries_data_abstraction/2796730463b0be8c.png" alt="" class="responsive-image" />
 
 <ul>
 <li>물론 인스턴스 죽으면 인메모리 큐도 싹 다 증발되니, data loss를 허용하는 유즈케이스에 대해서만 사용이 가능</li>
