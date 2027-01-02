@@ -3,7 +3,7 @@
     title: 'Distributed Counter',
     date: '2025-04-16',
     categories: ["Backend"],
-    coverImage: '/images/Distributed_Counter/0dc3826774306863.png',
+    coverImage: '/images/Distributed_Counter/763a72b64e76c81d.png',
     coverWidth: 16,
     coverHeight: 9,
     excerpt: '',
@@ -20,13 +20,13 @@
 
 <p></p>
 
-<img src="/images/Distributed_Counter/0dc3826774306863.png" alt="" class="responsive-image" />
+<img src="/images/Distributed_Counter/763a72b64e76c81d.png" alt="" class="responsive-image" />
 
 <p>을 하려 했는데, 이걸 읽으려면 <a href="https://netflixtechblog.com/introducing-netflix-timeseries-data-abstraction-layer-31552f6326f8">Timeseries Data Abstraction</a>을 먼저 봐야 한다…</p>
 
 <p></p>
 
-<img src="/images/Distributed_Counter/05b0a6f91333d200.png" alt="" class="responsive-image" />
+<img src="/images/Distributed_Counter/1987850eee248a79.png" alt="" class="responsive-image" />
 
 <p>하지만 읽었죠?</p>
 
@@ -74,7 +74,7 @@
 
   <details>
     <summary>잼민아 hedging이 뭐야</summary>
-    <img src="/images/Distributed_Counter/5b00f796a7483a2b.png" alt="" class="responsive-image" />
+    <img src="/images/Distributed_Counter/78de765196d4ef51.png" alt="" class="responsive-image" />
 
   </details>
 
@@ -108,7 +108,7 @@
 
 <ol>
 <li>Approach 1: Storing a Single Row per Counter
-  <img src="/images/Distributed_Counter/759a165f05433281.png" alt="" class="responsive-image" />
+  <img src="/images/Distributed_Counter/4d4b5353ff64201d.png" alt="" class="responsive-image" />
 
   <ul>
   <li>멱등성도 없고 경합걸리면 성능 떨어져서 구리다</li>
@@ -124,7 +124,7 @@
   <li>각 인스턴스가 주기적으로 메모리에 있는 수를 세어서 디스크로 flush</li>
   <li>flush할 때 Jitter 걸면 경합도 줄일 수 있음</li>
   </ul>
-  <img src="/images/Distributed_Counter/5c3c9c2ab9462ff3.png" alt="" class="responsive-image" />
+  <img src="/images/Distributed_Counter/7dc63653159c2dd7.png" alt="" class="responsive-image" />
 
   <ul>
   <li>인메모리? 서버꺼지면 데이터손실 막을 수가 없음</li>
@@ -137,7 +137,7 @@
   <li>도와줘 카프카형</li>
   <li>여러 개의 토픽 파티션을 만들고 카운터 키를 특정 파티션에 해싱하여, 동일한 카운터가 동일한 컨슈머에 의해 처리</li>
   </ul>
-  <img src="/images/Distributed_Counter/a61e0562fbca9c7a.png" alt="" class="responsive-image" />
+  <img src="/images/Distributed_Counter/b20b379d7888f53f.png" alt="" class="responsive-image" />
 
   <ul>
   <li>하지만 딜레이가 좀 생기고, 처리량이 증가하면 파티션이 리밸런싱되는 것에 맞춰 대응해줘야하는데 상당히 번거로움</li>
@@ -149,7 +149,7 @@
   <li><a href="https://netflixtechblog.com/introducing-netflix-timeseries-data-abstraction-layer-31552f6326f8">Timeseries Data Abstraction</a>을 쓰는 방식</li>
   <li>event_time과 event_id가 있으면 멱등 key도 보장할 수 있다</li>
   </ul>
-  <img src="/images/Distributed_Counter/d3215fff13f60e73.png" alt="" class="responsive-image" />
+  <img src="/images/Distributed_Counter/3c5810187332389f.png" alt="" class="responsive-image" />
 
 </li>
 </ol>
@@ -169,7 +169,7 @@
 
 <ul>
 <li>Aggregating Count Events
-  <img src="/images/Distributed_Counter/558a7c8fe438005f.png" alt="" class="responsive-image" />
+  <img src="/images/Distributed_Counter/1b6f4e72dd4ba3db.png" alt="" class="responsive-image" />
 
   <ul>
   <li>모든 read 요청마다 개별 increment를 모두 확인하는 건 너무 느리니, 백그라운드에서 aggregate를 돌자</li>
@@ -183,7 +183,7 @@
   </ul>
 </li>
 <li>Rollup Store
-  <img src="/images/Distributed_Counter/84a3684e5662e0b6.png" alt="" class="responsive-image" />
+  <img src="/images/Distributed_Counter/cad737696eea15f6.png" alt="" class="responsive-image" />
 
   <ul>
   <li>읽은 것들을 적절히 저장해줍니다</li>
@@ -191,7 +191,7 @@
   </ul>
 </li>
 <li>Rollup Cache
-  <img src="/images/Distributed_Counter/9f25ae545fc8cc8c.png" alt="" class="responsive-image" />
+  <img src="/images/Distributed_Counter/3793b40ef07a592d.png" alt="" class="responsive-image" />
 
   <ul>
   <li>읽기 성능을 위해 각 캐시의 값은 EVCache에 저장한답니다</li>
@@ -202,9 +202,9 @@
 
 <ul>
 <li>Rollup Pipeline
-  <img src="/images/Distributed_Counter/a7bf02d03a4eea3c.png" alt="" class="responsive-image" />
+  <img src="/images/Distributed_Counter/6af58e84275de511.png" alt="" class="responsive-image" />
 
-  <img src="/images/Distributed_Counter/beef8a7ae40ecaee.png" alt="" class="responsive-image" />
+  <img src="/images/Distributed_Counter/ae3d6b7eb32353e0.png" alt="" class="responsive-image" />
 
   <ul>
   <li>카운터에 무슨 요청이든 발생하면 롤업 이벤트를 보냄. 이벤트는 인메모리 큐에 쌓이고 중복을 최대한 제거(주어진 기간 동안 한 번만 aggregate를 실행)</li>
